@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MoodJournal</string>
+    <string name="empty_view_text">No entries yet. Tap + to add your mood journal.</string>
+</resources>
